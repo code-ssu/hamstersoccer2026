@@ -4,11 +4,11 @@
 로봇의 움직임은 프로그램이 직접 계산하고, **Claude 감독**(선택 기능)이 경기 상황을 보고 몇 초마다 전략을 고릅니다.
 
 > **버전 안내** — v1.0.6: Claude 감독 포함 (감독을 쓰려면 인터넷과 Anthropic API 키 필요) /
-> v1.0.5: Claude 감독 없는 버전 (인터넷 없이 동작). 두 버전 모두 [Releases](https://github.com/code-ssu/hamstersoccer2026/releases) 에 있습니다.
+> v1.0.5: Claude 감독 없는 버전 (인터넷 없이 동작). 두 버전 모두 [Releases](https://github.com/codebee-kr/hamstersoccer2026/releases) 에 있습니다.
 
 ## 설치
 
-1. [Releases](https://github.com/code-ssu/hamstersoccer2026/releases) 에서 `HamsterSoccer-Setup-<버전>.exe` 를 내려받아 실행합니다.
+1. [Releases](https://github.com/codebee-kr/hamstersoccer2026/releases) 에서 `HamsterSoccer-Setup-<버전>.exe` 를 내려받아 실행합니다.
 2. **Claude API 키** 화면에서 Anthropic API 키(`sk-ant-...`)를 입력합니다. 비워 두면 나중에 앱의 **[API 키]** 로 입력할 수 있습니다.
    키는 `%APPDATA%\HamsterSoccer\config.json` 에 저장되며, 프로그램을 제거하면 함께 지워집니다.
 3. 햄스터봇 USB 동글용 **Silicon Labs CP210x 드라이버**는 설치 파일에 들어 있지 않습니다.
